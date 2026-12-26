@@ -1,11 +1,11 @@
 {
   "sources": {
     "website": {
-      "commit": "8587dc3b3a74e61e85d44ff7763a1f84b6bcc268",
+      "commit": "b16d730130b53ecbdd8537d594081a575f33e877",
       "docs": "apps/web/src/content/docs/v4"
     },
     "effect": {
-      "commit": "0029d511f3135e7c5f35d574de0b8efd325fcb48"
+      "commit": "81616e7816420d9a7b5ec227ea8d8d32221d995d"
     }
   },
   "warnings": [],
@@ -7050,9 +7050,9 @@
         }
       ],
       "codeBlocks": 36,
-      "words": 3609,
-      "bytes": 29798,
-      "sourceSha256": "235fd0dd4d476ce25b2c1f2ac80c7bab06b8b3114775189a7170d1c9776d7da2"
+      "words": 3663,
+      "bytes": 30176,
+      "sourceSha256": "c65cc379d6e8c0373783a6975f9b4a8ea9e1f0841c363a1d97305645e452432d"
     },
     {
       "kind": "effect-guide",
@@ -7448,9 +7448,9 @@
         }
       ],
       "codeBlocks": 21,
-      "words": 5688,
-      "bytes": 46584,
-      "sourceSha256": "aa11edac75a3df80c47dcc8bd1c884c985a3f2c0996ff0e832662bd8b4be0fea"
+      "words": 5698,
+      "bytes": 46485,
+      "sourceSha256": "6e74b5ca77184d484bc2a23460ce4842290a89f9c99525a04e9f262acfba6fae"
     },
     {
       "kind": "effect-guide",
@@ -7553,42 +7553,22 @@
       "kind": "effect-guide",
       "path": "effect/guides/README.md",
       "source": "packages/effect/README.md",
-      "title": "effect",
+      "title": "Effect",
       "description": "",
       "headings": [
         {
           "level": 1,
-          "text": "effect"
+          "text": "Effect"
         },
         {
           "level": 2,
-          "text": "Installation"
-        },
-        {
-          "level": 2,
-          "text": "Requirements"
-        },
-        {
-          "level": 2,
-          "text": "Links"
-        },
-        {
-          "level": 2,
-          "text": "Let's talk"
-        },
-        {
-          "level": 2,
-          "text": "Overview"
-        },
-        {
-          "level": 2,
-          "text": "JOSE"
+          "text": "Compatibility and support"
         }
       ],
-      "codeBlocks": 2,
-      "words": 684,
-      "bytes": 5866,
-      "sourceSha256": "2ac0c9075e13fbd290f4afbd9e5e75e5c288fc601caa9b609719b81fe05f8bd7"
+      "codeBlocks": 1,
+      "words": 143,
+      "bytes": 1524,
+      "sourceSha256": "7b78105572b1e9005bc3a3bb6361e8ec3d7830163f38003fa48eeaaaa499e6d7"
     },
     {
       "kind": "effect-guide",
@@ -8282,10 +8262,10 @@
           "text": "Integrations"
         }
       ],
-      "codeBlocks": 263,
-      "words": 30634,
-      "bytes": 248330,
-      "sourceSha256": "7d04e7adb8c1299b7366f9082abdcd8d4b8456e6b8d8baec8d2f80ce57661993"
+      "codeBlocks": 264,
+      "words": 30818,
+      "bytes": 249788,
+      "sourceSha256": "20472427906675a086344c1d961a4e4b8e47a8684366668cac01fb52f5ea304e"
     },
     {
       "kind": "effect-llms",
@@ -8428,9 +8408,9 @@
         }
       ],
       "codeBlocks": 5,
-      "words": 2651,
-      "bytes": 22490,
-      "sourceSha256": "3a9c89420e98335ebc7180558c6e7cc65a49b285323ff0b78a172d348b8c9158"
+      "words": 2691,
+      "bytes": 22830,
+      "sourceSha256": "2a30f6b71c79fdf76c45bc0d10bc14a9aaedd270ed9ebce7b3a6b45cb9416b80"
     },
     {
       "kind": "ai-docs-example",
@@ -9322,6 +9302,18 @@
     },
     {
       "kind": "ai-docs-example",
+      "path": "effect/ai-docs/src/71_ai/40_provider-transformer.ts",
+      "source": "ai-docs/src/71_ai/40_provider-transformer.ts",
+      "title": "40_provider-transformer.ts",
+      "description": "",
+      "headings": [],
+      "codeBlocks": 0,
+      "words": 0,
+      "bytes": 4821,
+      "sourceSha256": "d6df1f8273dc2f044d60b6ff04a3a87445371c80d15987de3eb5cbbb2ac1f633"
+    },
+    {
+      "kind": "ai-docs-example",
       "path": "effect/ai-docs/src/71_ai/fixtures/domain/LaunchPlan.ts",
       "source": "ai-docs/src/71_ai/fixtures/domain/LaunchPlan.ts",
       "title": "LaunchPlan.ts",
@@ -9377,8 +9369,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3061,
-      "sourceSha256": "9c164859fa191e97fad2b31cef0151095ecd7644c032a66f5c0eba528984acf3"
+      "bytes": 3067,
+      "sourceSha256": "56b50750224ec2147c1f3654887f3379678b5f604fbc60f03b9ced3919693e81"
     },
     {
       "kind": "ai-docs-example",
@@ -9389,8 +9381,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2226,
-      "sourceSha256": "1d32167d53266fe4b048341b9099b3803add1ea26faf7bdae4f188737157e148"
+      "bytes": 2240,
+      "sourceSha256": "4365cc92de63a139c865473a946c2e6706a326956c8e99cec16f68d2022da764"
     },
     {
       "kind": "ai-docs-example",
@@ -9401,8 +9393,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3838,
-      "sourceSha256": "4279346975a35664847d9e09d7c0e006e10d83adba323d6abfcb792b5012be24"
+      "bytes": 3844,
+      "sourceSha256": "6bddc29348f6f698c85c3c4dc8441471ffb15d4b685244aa47876b323699a899"
     },
     {
       "kind": "ai-docs-example",
@@ -9425,8 +9417,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4784,
-      "sourceSha256": "5a2666c714874993b43e3c31a2102647d452f3cf885e2bc423481259d8149aca"
+      "bytes": 4790,
+      "sourceSha256": "8f758176e0a357de7576c0d1a7caad005204c055efb59072fa1d9a0f6c284730"
     },
     {
       "kind": "ai-docs-example",
@@ -9437,8 +9429,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4064,
-      "sourceSha256": "91956bfda0b32aacc56024166259edd9eebb5c5674f9f7f30cd973b329609340"
+      "bytes": 4070,
+      "sourceSha256": "4efce254d77e48d7da1ad72e2390a1d3df485a11fb10931f7ceafa01c4f75da8"
     },
     {
       "kind": "ai-docs-example",
@@ -9461,8 +9453,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4899,
-      "sourceSha256": "fb2bd58601e6329dedb2bf3828b84d3c3582d5e30256307da787af3c54fb2fdb"
+      "bytes": 4905,
+      "sourceSha256": "3ddb7bdf6f17cb8c46a06a4137c6aa863757bdbd3f73ea9c3925433d63b1d6c7"
     },
     {
       "kind": "ai-docs-example",
@@ -9485,8 +9477,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3167,
-      "sourceSha256": "5897fd44db53968a71c9c7319755e8a28f0861303319936b7cdda7ba506755d5"
+      "bytes": 3173,
+      "sourceSha256": "d3c5708e389d442efcaec01ccbaae882cbfaaf41222b4be1530d66ae376ec9a7"
     },
     {
       "kind": "ai-docs-example",
@@ -9521,8 +9513,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2823,
-      "sourceSha256": "029ff9ed899ff825207c89736635aea39834912fdd4dff31f9e77deda819732c"
+      "bytes": 2829,
+      "sourceSha256": "0e15b4ec5800369f549657061a80db60fd624c6288baab23bf36f79bfa2d28b9"
     },
     {
       "kind": "ai-docs-example",
@@ -9533,8 +9525,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 7841,
-      "sourceSha256": "c3e80dc7d3108c2c147b4664f653593cb99f44e80207cdd7068b07a126cd923f"
+      "bytes": 7847,
+      "sourceSha256": "31d8b32e565572347d9ea504d0cdbfb4155669a95222125e61a9d44c5c9e6f4e"
     },
     {
       "kind": "ai-docs-example",
@@ -9557,8 +9549,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 6111,
-      "sourceSha256": "63ee83a1938d4db70d63c0c1cbdfa476839941f774bc1edfb3589ef4a033586d"
+      "bytes": 5969,
+      "sourceSha256": "d50d3da77cc22448b8268510091661e8f4b75fdab92a48095a1d283ad011341f"
     },
     {
       "kind": "ai-docs-example",
@@ -9569,8 +9561,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 1386,
-      "sourceSha256": "a187dc52ee1bf8c3f3705717f31be1718132e71a79517627ea9a1437536ac669"
+      "bytes": 1385,
+      "sourceSha256": "8fe73eab5b91fbc8504e4d63ea5d8854b3a5177568badb1333a8db1352f2cf8c"
     },
     {
       "kind": "ai-docs-example",
@@ -9641,8 +9633,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4906,
-      "sourceSha256": "7dda8e0ba066161009a28e52916b9c8c05bc8dce1e55996fdf575e43e5b78f4e"
+      "bytes": 4889,
+      "sourceSha256": "8efa2d184f6deb05f5428cbb808cbf92512a744447fa084073887418f8f19d1f"
     },
     {
       "kind": "ai-docs-example",
@@ -9677,8 +9669,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3929,
-      "sourceSha256": "bf4e010ee5e1b85e3c0e1f43837def9a467e9c746dc86177edca527d5f1f2523"
+      "bytes": 3935,
+      "sourceSha256": "e05bfa7cc31dab8160175e08fe3b1fd02e74871a45ede0ea594c2009687e6eb8"
     },
     {
       "kind": "ai-docs-example",
@@ -9689,8 +9681,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 920,
-      "sourceSha256": "545158109cfaecb2baccd7752d176bfbea4b236a22f1ba3cfa59d86fac25928d"
+      "bytes": 1813,
+      "sourceSha256": "e932c1355c729c163fb22dd870b7156833d1fa1bbe6731c863d84e575caa0a4d"
     },
     {
       "kind": "ai-docs-example",
@@ -9713,8 +9705,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 304,
-      "sourceSha256": "90054f62552abaece132d125328f31555802d5786c7f6e9043995e2da5aab294"
+      "bytes": 1197,
+      "sourceSha256": "debae03ab9d02ff876768d702507355dd934ba06871c05b10849cd9a65d5cf30"
     },
     {
       "kind": "ai-docs-example",
@@ -9737,8 +9729,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3762,
-      "sourceSha256": "dfc389f44a47d63360852d99b3c9c2638d5b2be7c79ca935abf1a81f09c0aa68"
+      "bytes": 4105,
+      "sourceSha256": "64a0b700a68babe07e90d3c8e8e99e0067d90d9ac9b983c3f0c584d9b66dff51"
     },
     {
       "kind": "ai-docs-example",
@@ -9809,8 +9801,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4520,
-      "sourceSha256": "5d685db22fb41d786629dd95a8052f7a96808d5c0512082c781d0b6b9b4cfec5"
+      "bytes": 4723,
+      "sourceSha256": "7150046c5d3cefa896ebc136b2b0f4ab88d6a6b6099c4f7243caf5876a3c6757"
     },
     {
       "kind": "ai-docs-example",
@@ -9893,8 +9885,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2202,
-      "sourceSha256": "7504cc0147a72e39f0f5b8560475734fa6fdaf84275709e034abad564c75ac04"
+      "bytes": 2208,
+      "sourceSha256": "8336ea02aec4ab5911b4a416fde1567424ebdbbedf852efb282ca87a4b4292da"
     },
     {
       "kind": "ai-docs-example",
@@ -9953,8 +9945,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4385,
-      "sourceSha256": "f6449e046c9f5a68fbe05fffbc1c26f01a4e259a3a1d976b5e953ca690df9cfb"
+      "bytes": 4391,
+      "sourceSha256": "c721edb9dc9dcf23710072ede917a130b820a1c8165e715a3cecfb5066eb34a2"
     },
     {
       "kind": "ai-docs-example",
@@ -9965,8 +9957,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4604,
-      "sourceSha256": "5701b0b0568ba8eb3a7fd90174e370fe73f2f567b22582ab8bb5e6ee59c2d49a"
+      "bytes": 4610,
+      "sourceSha256": "5be459f55129de660929183da22f4df4834e9061eb5db178caac9a890fdab6eb"
     },
     {
       "kind": "ai-docs-example",
@@ -10097,8 +10089,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3087,
-      "sourceSha256": "3d9de8632ec6985923037a74ce23aff5016e7e5b8addca4e8814a07167209dea"
+      "bytes": 3581,
+      "sourceSha256": "ebd476126f908ea42771f521ec0e2c0bdae07d74d3d18126ccf98a88da64eb7e"
     },
     {
       "kind": "ai-docs-example",
@@ -10121,8 +10113,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4531,
-      "sourceSha256": "52a9c885b55c6d52343d5a180a2173237207bcaf78939a4abf89a00219cefa83"
+      "bytes": 4816,
+      "sourceSha256": "53d36c6a91b53d44f486c575015e465abd2f48cc61ad5f0b92bab29d502ffdc0"
     },
     {
       "kind": "ai-docs-example",
@@ -10193,8 +10185,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3868,
-      "sourceSha256": "412db908583115732f293170af0313e401c2208cd90d0306c0a9dd75ca866be9"
+      "bytes": 3874,
+      "sourceSha256": "9c78557d3078f58cedb14834c12e48f554788d3d159b17a94c7b50a28bc631e2"
     },
     {
       "kind": "ai-docs-example",
@@ -10205,8 +10197,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3296,
-      "sourceSha256": "262b3d3ab634df2410d725e53ea706f99be77c3d742dd9274bfbbce5e6015f10"
+      "bytes": 3302,
+      "sourceSha256": "b151344937dbd1141f5506aa9d9454d82e46102c855a07270db378581107ada1"
     },
     {
       "kind": "ai-docs-example",
@@ -10217,8 +10209,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3220,
-      "sourceSha256": "48c773eb05be9b22f4d23770991c7b582c1ff0f52439d0fe566a4f2e55dbf014"
+      "bytes": 3226,
+      "sourceSha256": "f358f3a9ed3f77458f7e6e2716768531f8fc48bbfe27507ebd18d195830a400a"
     },
     {
       "kind": "ai-docs-example",
@@ -10229,8 +10221,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2887,
-      "sourceSha256": "5d721fd45ea2c458fcc5714f90ced029786678ed4e4cc722328c84c408d1594b"
+      "bytes": 2893,
+      "sourceSha256": "e29b7e58eee60b66e77566869484c61e6fe427ef717d926ff6acbec6dafbb717"
     },
     {
       "kind": "ai-docs-example",
@@ -10241,8 +10233,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 1977,
-      "sourceSha256": "ca254f283fc5960f53c406cf1a459084a33bedf49719dc4c5b6180071a504c3e"
+      "bytes": 1983,
+      "sourceSha256": "73c83f11e66c1b0a16e10d3415a3762090f969dfe2d4ab2dce45d5d67a4d0f3f"
     },
     {
       "kind": "ai-docs-example",
@@ -10253,8 +10245,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2908,
-      "sourceSha256": "e5446f74d76720f0776d54a09ec43faf81820792d271b270a6b4a9ac8cb40b72"
+      "bytes": 2914,
+      "sourceSha256": "50156e4b2060f845084510e5308296271e89bc87af13c81437c011a39bbfd5cb"
     },
     {
       "kind": "ai-docs-example",
@@ -10265,8 +10257,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 3026,
-      "sourceSha256": "7b8986084ae43b43ce877da9f55cac74a53aafa7a7029a3b593c3dc214581980"
+      "bytes": 3032,
+      "sourceSha256": "29b672cef4ea230917a76845299b232c94571b4f3951a1e9d2a95f12db0231df"
     },
     {
       "kind": "ai-docs-example",
@@ -10277,8 +10269,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2331,
-      "sourceSha256": "27d696177fe3af9ad7b3a7661cd22411ff7a54f904ee77d21990746fc2e5bb00"
+      "bytes": 2337,
+      "sourceSha256": "69b05efdb28ecb3a5d5ee442c1088b38d766096ee72f53fccc09ddefb15a2426"
     },
     {
       "kind": "ai-docs-example",
@@ -10289,8 +10281,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2927,
-      "sourceSha256": "a6d69bd7f44ac74c185d7fff0605541ca1ec6bdbde67066b45e1dccf5e3a27fe"
+      "bytes": 2933,
+      "sourceSha256": "a61d61cb3736a44a7e966274d225f9f10948ca827ce81053bd119916bcbb741c"
     },
     {
       "kind": "ai-docs-example",
@@ -10301,8 +10293,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 4225,
-      "sourceSha256": "5ab10fc7e9fbb44e1dbafc1061be676c1854e4ddf2c4b5577e455b10058360b1"
+      "bytes": 4231,
+      "sourceSha256": "d629fa27af2bb33ce8dabc44afe2fc8811f295a1b1437ba7ed8ee2d0e5398878"
     },
     {
       "kind": "ai-docs-example",
@@ -10325,8 +10317,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 1514,
-      "sourceSha256": "d8a46dd448cca4c06af9dcba03ad8ea976238bd1d5c31bcb0750b1462f427add"
+      "bytes": 1520,
+      "sourceSha256": "febe51561cc20b752e0a477047e2a4da53dad709afb955ca5416f31b99c11107"
     },
     {
       "kind": "ai-docs-example",
@@ -10349,8 +10341,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 5131,
-      "sourceSha256": "acad00f2b758e8aaac726f3fc6e942a5ee091e6fc8d6a937f31c4f951cacd1b0"
+      "bytes": 5137,
+      "sourceSha256": "5a50da0d6c6d9feebc1d210340bc938e3ef5bcc061c69df173a3c13e38682f70"
     },
     {
       "kind": "ai-docs-example",
@@ -10373,8 +10365,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 5111,
-      "sourceSha256": "e863100803003181fcaaca4da8d80af3f581d6e0814f3db229b8afe1e330c2e5"
+      "bytes": 5117,
+      "sourceSha256": "4be3604bb251dbfa258a235ea65ba27dbac5e81259c51e45393c54744da424e9"
     },
     {
       "kind": "ai-docs-example",
@@ -10409,8 +10401,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 5020,
-      "sourceSha256": "1e62c987864de363d4420c4568d92fa2e414669659afa1c78f276180f697bc86"
+      "bytes": 5026,
+      "sourceSha256": "f0f48821ff4ba2ca68dc5bc3b79fdb4e85fcf29541986684bfa52f4d71e248d5"
     },
     {
       "kind": "ai-docs-example",
@@ -10474,15 +10466,15 @@
     },
     {
       "kind": "ai-docs-example",
-      "path": "effect/ai-docs/src/90_ui/fixtures/domain/Note.ts",
-      "source": "ai-docs/src/90_ui/fixtures/domain/Note.ts",
+      "path": "effect/ai-docs/src/90_ui/fixtures/domain/notes/Note.ts",
+      "source": "ai-docs/src/90_ui/fixtures/domain/notes/Note.ts",
       "title": "Note.ts",
       "description": "",
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 1376,
-      "sourceSha256": "ddb9dff97ff6c458a50bcf4f7eea7d0e60a67345195b474a3d0c26b5b3427f49"
+      "bytes": 1534,
+      "sourceSha256": "683d20c58f5b8bb1e122564d6db6100e5e27ec92edaf50d2f4d4eb380d7a9f62"
     },
     {
       "kind": "ai-docs-example",
@@ -10517,8 +10509,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 13335,
-      "sourceSha256": "3b961ead00c0845cbae199dca2e8bca46ae25b02c9d3c5fa172c090c57f1f2d3"
+      "bytes": 13341,
+      "sourceSha256": "806ee70660b84a56c8d31cb7085c604a338a8b65ebb61135b3c654675288e566"
     },
     {
       "kind": "ai-docs-example",
@@ -10541,8 +10533,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 862,
-      "sourceSha256": "cf0d92aee7d4e20266cdfe0810ade2ae0ae7e5ca9fd45caf84c1ed02ca880ce0"
+      "bytes": 868,
+      "sourceSha256": "0163a21ea86d460755e5fe2c03605113a022f2a6aa2b32575ff1451e2b41b085"
     },
     {
       "kind": "ai-docs-example",
@@ -10553,8 +10545,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 568,
-      "sourceSha256": "8175ebdad90a733f2aa90c2aecd849e4f82f4e5a9d2ca72d7d2ecfccddef1573"
+      "bytes": 574,
+      "sourceSha256": "8a73ea47f3c203ecbefd6e2d5163626c763cb984d7559204489f55f64adce07f"
     },
     {
       "kind": "ai-docs-example",
@@ -10565,8 +10557,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 747,
-      "sourceSha256": "241908f6eeff44a86bd5d4593c490b3142929135e3f4b25623b2930806faf70b"
+      "bytes": 753,
+      "sourceSha256": "2a76a6a31b68998c38503f4e9948359afdb3e3544b8b8c33074858790f96d043"
     },
     {
       "kind": "ai-docs-example",
@@ -10577,8 +10569,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 5523,
-      "sourceSha256": "7d2b315e04c31b8675949bc4a2e28671dc4054cd46ed6e4fed422c81b03c7f66"
+      "bytes": 5371,
+      "sourceSha256": "7b3eb087eba53309be85f0952f6990ba967a3bbf97f17e44d78840e700660eb3"
     },
     {
       "kind": "ai-docs-example",
@@ -10601,8 +10593,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 5621,
-      "sourceSha256": "95eff7ac90c3ae545b1cc6d3425961bfa24ca146a857205e1f0de1afc8a1725d"
+      "bytes": 5659,
+      "sourceSha256": "c1798bf066d2082b69267a1126f51d1f73b947a873a89bf30c5592a40d77ae4c"
     },
     {
       "kind": "ai-docs-example",
@@ -10613,8 +10605,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 5747,
-      "sourceSha256": "d09ee4a69f85469d7cdb6fc4ad519e0cb0a86fa0af486d0faace3f7a3154a06d"
+      "bytes": 5753,
+      "sourceSha256": "e32c93828651df99a1d49e5119d25fd851c8605f8a857b5edd3d5f56659cd0f9"
     },
     {
       "kind": "ai-docs-example",
@@ -10625,8 +10617,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 1756,
-      "sourceSha256": "25df6919aaefffd50b163ea384a923d019c5bd58d9457c21c6acb566de79620b"
+      "bytes": 1762,
+      "sourceSha256": "4b9961f1ed752570ee09a4b2e119a8a8d92101d4d9a79d6b97d74d7336207609"
     },
     {
       "kind": "ai-docs-example",
@@ -10637,8 +10629,8 @@
       "headings": [],
       "codeBlocks": 0,
       "words": 0,
-      "bytes": 2754,
-      "sourceSha256": "3768a39242977420e8a5945da21c0857537fd05fde418604fe3e04ee64fe6b4e"
+      "bytes": 2760,
+      "sourceSha256": "c0930503b1feb7c5be46b3d5d95d00abd486cba038f512a299bee7518b0f0887"
     },
     {
       "kind": "ai-docs-example",
